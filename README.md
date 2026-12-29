@@ -10,7 +10,7 @@ Para Chrome, Edge y Brave en computadora.
 2. Abrí `chrome://extensions` y activá el modo de desarrollador.
 3. Tocá «Cargar descomprimida» y elegí la carpeta `extension`.
 
-Para bajar videos, abrí además el instalador de la carpeta `ytdlp-service`. Necesita Python 3.10 o superior y ffmpeg.
+Para bajar videos, guardar lo que copiás fuera del navegador y ver todo tu uso de IA, abrí además el instalador de la carpeta `ytdlp-service`. Necesita Python 3.10 o superior y, para los videos, ffmpeg.
 
 Este repositorio solo guarda las descargas.
 
