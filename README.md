@@ -1,6 +1,6 @@
 <img src="prism.png" alt="PRISM" width="260">
 
-Mirá cómo está hecho cualquier sitio. PRISM vive en el borde del navegador: medí, copiá colores y tipografías, bajá recursos y quitá fondos sin salir de la página.
+Mirá cómo está hecho cualquier sitio. PRISM vive en el borde del navegador: copiá colores y tipografías, bajá recursos, quitá fondos, capturá y grabá sin salir de la página.
 
 ### [Descargar la última versión](https://github.com/iaaan12/prism/releases/latest/download/PRISM.zip)
 
@@ -13,3 +13,5 @@ Para Chrome, Edge y Brave en computadora.
 Para bajar videos, abrí además el instalador de la carpeta `ytdlp-service`. Necesita Python 3.10 o superior y ffmpeg.
 
 Este repositorio solo guarda las descargas.
+
+Sonidos: [elevenlabs.io](https://elevenlabs.io).
