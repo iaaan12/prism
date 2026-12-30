@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://prism.holasoyian.com.ar/">
-    <img src="assets/readme/portada.webp" width="1120" alt="PRISM. Mirá cómo está hecho cualquier sitio. Una tropilla cruza un campo naranja.">
+    <picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/readme/portada-animado.webp"><img src="assets/readme/portada.webp" width="1120" alt="PRISM. Mirá cómo está hecho cualquier sitio. Una tropilla cruza un campo naranja."></picture>
   </a>
 </p>
 
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iaaan12/prism/releases/latest/download/PRISM.zip"><img src="assets/readme/descargar.webp" width="144" alt="Descargar PRISM.zip"></a>
+  <a href="https://github.com/iaaan12/prism/releases/latest/download/PRISM.zip"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/readme/descargar-animado.webp"><img src="assets/readme/descargar.webp" width="144" alt="Descargar PRISM.zip"></picture></a>
   &nbsp;
   <a href="#instalar"><img src="assets/readme/instalar-boton.webp" width="144" alt="Cómo se instala"></a>
 </p>
@@ -34,17 +34,17 @@ PRISM vive en el borde derecho del navegador. Acercá el mouse para abrirlo y tr
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/readme/estilos.webp" alt="Panel de estilos de PRISM con la paleta extraída de una página">
+      <picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/readme/estilos-animado.webp"><img src="assets/readme/estilos.webp" alt="Panel de estilos de PRISM con la paleta extraída de una página"></picture>
       <p><strong>Colores y tipografías</strong></p>
       <p>Copiá colores y fuentes, ordenados por uso.</p>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/readme/recursos.webp" alt="Imagen de un caballo con el fondo eliminado">
+      <picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/readme/recursos-animado.webp"><img src="assets/readme/recursos.webp" alt="Imagen de un caballo con el fondo eliminado"></picture>
       <p><strong>Imágenes e íconos</strong></p>
       <p>Descargá recursos y quitá fondos en tu equipo.</p>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/readme/capturas.webp" alt="Captura enmarcada con los datos de contacto ocultos">
+      <picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/readme/capturas-animado.webp"><img src="assets/readme/capturas.webp" alt="Captura enmarcada con los datos de contacto ocultos"></picture>
       <p><strong>Capturas</strong></p>
       <p>Capturá áreas o páginas enteras y ocultá datos personales.</p>
     </td>
